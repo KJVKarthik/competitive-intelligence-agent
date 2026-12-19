@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: marketintel-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: public_demo
+      - key: APP_SERVE_FRONTEND
+        value: "true"
+      - key: DATA_MODE
+        value: demo

@@ -1,0 +1,27 @@
+{
+  "observations": [
+    {
+      "competitor": "Amazon India",
+      "product": {"brand":"Apple","model":"iPhone 15","ram_gb":6,"storage_gb":128},
+      "external_id": "demo-0-0",
+      "source_url": "https://example.invalid/marketintel/demo-0-0",
+      "observed_at": "2026-12-10T10:00:00+00:00",
+      "price": 54999,
+      "mrp": 66999,
+      "conditional_offer": "Illustrative bank offer, ₹500",
+      "availability": "in_stock"
+    }
+  ],
+  "reviews": [
+    {
+      "competitor":"Amazon India",
+      "product":{"brand":"Apple","model":"iPhone 15","ram_gb":6,"storage_gb":128},
+      "external_id":"demo-0-0",
+      "source_url":"https://example.invalid/marketintel/sample-review",
+      "observed_at":"2026-12-10T10:00:00+00:00",
+      "review_id":"sample-extra-1",
+      "rating":2,
+      "body":"Simulated review: the battery drained quickly."
+    }
+  ]
+}
